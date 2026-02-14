@@ -1,0 +1,33 @@
+# ── Credentials & Secrets ──
+credentials/
+token.json
+credentials.json
+.env
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environment ──
+venv/
+.venv/
+ENV/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+# ── Logs ──
+mailbot.log
+

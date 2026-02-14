@@ -1,0 +1,22 @@
+# Gmail API
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# Google Gemini LLM
+google-generativeai>=0.8.0
+
+# HTML Cleaning
+beautifulsoup4>=4.12.0
+
+# Telegram Bot
+requests>=2.31.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Optional: WhatsApp via Twilio
+# twilio>=8.10.0
+
+# Testing
+pytest>=7.4.0
